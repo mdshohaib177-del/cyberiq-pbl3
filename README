@@ -1,0 +1,148 @@
+# Cyber IQ 🔐  
+A Cyber Security Awareness & MFA Demo Website
+
+## 🌐 Live Demo
+🔗 https://venerable-fenglisu-4db6e9.netlify.app/pbl
+
+---
+
+## 📌 Project Overview
+**Cyber IQ** is a static cyber-security awareness website integrated with a **React-based MFA (Multi-Factor Authentication) demo**.  
+The project demonstrates real-world deployment practices by combining **static HTML pages** with a **Vite + React SPA**, hosted under a sub-path.
+
+This project was built as part of a college cybersecurity initiative and focuses on:
+- Cyber awareness
+- Breach checking concepts
+- Secure authentication flows
+- Real deployment debugging & hosting knowledge
+
+---
+
+## 🧱 Project Structure
+CYBERIQ_FINAL/
+├── pbl/ # Overview / Home page
+├── awareness/ # Awareness hub
+├── breach/ # Breach information page
+├── about/ # About project
+├── mfa/ # React MFA (Vite build output)
+│ ├── index.html
+│ └── assets/
+├── assets/ # Shared static assets
+├── _redirects # Netlify routing rules
+├── index.html
+├── favicon.ico
+└── robots.txt
+
+---
+
+## 🔑 Key Features
+- 📄 Multi-page static website (HTML + CSS)
+- ⚛️ React (Vite) MFA Demo hosted under `/mfa`
+- 🔁 Proper SPA + static navigation handling
+- 🚀 Deployed using **GitHub + Netlify**
+- 🧭 Clean URL routing (no page reload issues)
+- 🛡️ Cyber-security themed UI
+
+---
+
+## ⚙️ Tech Stack
+- **HTML5**
+- **CSS3**
+- **JavaScript**
+- **React (Vite)**
+- **TypeScript**
+- **Netlify Hosting**
+- **GitHub**
+
+---
+
+## 🧠 Important Technical Notes
+- React source code is **not deployed directly**
+- Only **Vite build output (`dist`)** is hosted
+- Vite `base` is configured for subfolder deployment:
+  ```ts
+  base: "/mfa/"
+
+---
+
+## 🔑 Key Features
+- 📄 Multi-page static website (HTML + CSS)
+- ⚛️ React (Vite) MFA Demo hosted under `/mfa`
+- 🔁 Proper SPA + static navigation handling
+- 🚀 Deployed using **GitHub + Netlify**
+- 🧭 Clean URL routing (no page reload issues)
+- 🛡️ Cyber-security themed UI
+
+---
+
+## ⚙️ Tech Stack
+- **HTML5**
+- **CSS3**
+- **JavaScript**
+- **React (Vite)**
+- **TypeScript**
+- **Netlify Hosting**
+- **GitHub**
+
+---
+
+## 🧠 Important Technical Notes
+- React source code is **not deployed directly**
+- Only **Vite build output (`dist`)** is hosted
+- Vite `base` is configured for subfolder deployment:
+  ```ts
+  base: "/mfa/"
+
+## Netlify Redirect Rules
+/pbl/*        /pbl/index.html        200
+/awareness/*  /awareness/index.html  200
+/breach/*     /breach/index.html     200
+/about/*      /about/index.html     200
+
+/mfa/*        /mfa/index.html        200
+/             /pbl/index.html        200
+
+## 🚀 Deployment Flow
+
+1. Develop the static website pages using HTML, CSS, and JavaScript.
+
+2. Develop the MFA module as a React application using Vite.
+
+3. Configure Vite for sub-folder deployment:
+   ```ts
+   base: "/mfa/"
+4. Build the MFA React application:
+   npm run build
+5. Copy dist/index.html and dist/assets
+6. Paste into /mfa folder
+7. Commit & push to GitHub
+8. Netlify auto-deploys
+
+
+
+🧑‍💻 Author
+
+CyberIq team 
+B.Tech CSE (Cyber Security)
+Cyber IQ Project
+
+⭐ Acknowledgements
+
+React & Vite documentation
+
+Netlify hosting platform
+
+Open-source community
+
+
+---
+
+### 🔥 OPTIONAL (I can do this too)
+- Short README version
+- More “college-friendly” README
+- Add badges (Netlify, GitHub)
+- Add screenshots section properly
+- Convert this into **project report text**
+
+Just tell me 👊  
+And again — **well done** 💯
