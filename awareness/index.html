@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber IQ | Aware Hub</title>
+
+  <!-- SAME THEME CSS AS HOME -->
+  <link rel="stylesheet" href="./aware4.css">
+</head>
+<body>
+
+  <!-- 🔥 SAME NAVBAR AS HOME (FIXED) -->
+  <nav>
+    <div class="cyberiq-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L4 5V11C4 16.55 7.84 21.74 12 22C16.16 21.74 20 16.55 20 11V5L12 2Z"
+              stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Cyber IQ</span>
+    </div>
+
+   <ul class="nav-links">
+  <li><a href="/pbl">Overview</a></li>
+  <li><a href="/awareness" class="active">Aware Hub</a></li> <!-- ✅ -->
+  <li><a href="/breach">BreachCheck</a></li>
+  <li><a href="/mfa">MFA Lab</a></li>
+  <li><a href="/about">About</a></li>
+</ul>
+
+  </nav>
+
+  <!-- PORTAL CONTENT (UNCHANGED) -->
+  <div class="portal pop-up" id="portalBox">
+    <h1>Quantum Password Portal</h1>
+    <p>Enter a password to check its strength or generate a secure one!</p>
+
+    <input type="password" id="passwordInput" placeholder="Enter your password here..." />
+
+    <div class="buttons">
+      <button onclick="generatePassword()">Generate Password</button>
+      <button onclick="checkPassword()">Check Strength</button>
+    </div>
+
+    <div id="generatedPassword">Your generated password will appear here...</div>
+
+    <div id="strength"></div>
+
+    <div id="crackTime">
+      <h3>Password Crack Time Estimate</h3>
+      <p id="crackNoAI">Without AI: <span>--</span></p>
+      <p id="crackAI">With AI: <span>--</span></p>
+    </div>
+  </div>
+
+  <script src="./awarehub5.js"></script>
+</body>
+</html>

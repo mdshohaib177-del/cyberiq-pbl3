@@ -1,0 +1,7 @@
+/pbl/*        /pbl/index.html        200
+/awareness/*  /awareness/index.html  200
+/breach/*     /breach/index.html     200
+/about/*      /about/index.html     200
+
+/mfa/*        /mfa/index.html        200
+/             /pbl/index.html        200

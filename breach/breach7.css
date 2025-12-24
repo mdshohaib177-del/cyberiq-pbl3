@@ -1,0 +1,215 @@
+/* =======================
+   RESET
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =======================
+   BODY – CYBER IQ THEME
+======================= */
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  background:
+    radial-gradient(900px circle at 50% 20%, rgba(56,189,248,0.15), transparent 45%),
+    radial-gradient(800px circle at 80% 60%, rgba(139,92,246,0.15), transparent 45%),
+    linear-gradient(180deg, #020617 0%, #030712 60%, #020617 100%);
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* =======================
+   NAVBAR (SAME AS OVERVIEW)
+======================= */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 64px;
+  background: rgba(2, 6, 23, 0.75);
+  backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(56,189,248,0.15);
+}
+
+/* =======================
+   CYBER IQ LOGO
+======================= */
+.cyberiq-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #22d3ee;
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.cyberiq-logo svg {
+  filter: drop-shadow(0 0 6px rgba(34,211,238,0.35));
+}
+
+/* =======================
+   NAV LINKS (LOCKED)
+======================= */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #cbd5f5;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: transparent;
+  transition: color 0.25s ease;
+}
+
+/* Active page */
+.nav-links a.active {
+  background: linear-gradient(135deg, #22d3ee, #8b5cf6);
+  color: #020617;
+  box-shadow: 0 0 18px rgba(56,189,248,0.45);
+}
+
+/* Hover (non-active only) */
+.nav-links a:not(.active):hover {
+  color: #e5f4ff;
+}
+
+/* =======================
+   BREACH CONTAINER
+======================= */
+.breach-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 120px auto;
+  padding: 48px;
+
+  background: rgba(15, 23, 42, 0.78);
+  border-radius: 22px;
+  border: 1px solid rgba(56,189,248,0.18);
+  backdrop-filter: blur(18px);
+
+  box-shadow:
+    0 0 0 1px rgba(56,189,248,0.05),
+    0 30px 80px rgba(0,0,0,0.7);
+
+  transition: all 0.35s ease;
+}
+
+/* 🔥 SAME HOVER EFFECT AS OVERVIEW PAGE */
+.breach-container:hover {
+  border-color: rgba(56,189,248,0.45);
+  box-shadow:
+    inset 0 0 45px rgba(56,189,248,0.14),
+    0 0 30px rgba(56,189,248,0.25),
+    0 40px 90px rgba(0,0,0,0.85);
+}
+
+/* =======================
+   TEXT STYLES
+======================= */
+.headline {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #38bdf8;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  color: #60a5fa;
+  font-size: 1.4rem;
+  margin-top: 30px;
+}
+
+.text-block,
+.desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #cbd5f5;
+  margin-top: 10px;
+}
+
+/* =======================
+   LINKS
+======================= */
+.link-glow {
+  color: #22d3ee;
+  text-decoration: none;
+}
+
+.link-glow:hover {
+  text-decoration: underline;
+}
+
+/* =======================
+   FOOTER LINE
+======================= */
+.closing-line {
+  text-align: center;
+  margin: 30px auto 60px;
+  color: #22d3ee;
+  font-weight: 600;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 768px) {
+  nav {
+    padding: 14px 24px;
+  }
+
+  .breach-container {
+    padding: 30px;
+  }
+}
+/* ===== NAVBAR FIX (FINAL OVERRIDE) ===== */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 9999;
+}
+
+body {
+  margin: 0;
+}
+
+main,
+.container,
+.page-content {
+  padding-top: 90px;
+}

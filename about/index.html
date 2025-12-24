@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyber IQ | About Us</title>
+
+  <link rel="stylesheet" href="./about12.css" />
+</head>
+<body>
+
+  <!-- 🔥 SAME NAVBAR AS OTHER PAGES -->
+  <nav>
+    <div class="cyberiq-logo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2L4 5V11C4 16.55 7.84 21.74 12 22C16.16 21.74 20 16.55 20 11V5L12 2Z"
+              stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Cyber IQ</span>
+    </div>
+
+  <ul class="nav-links">
+  <li><a href="/pbl">Overview</a></li>
+  <li><a href="/awareness">Aware Hub</a></li>
+  <li><a href="/breach">BreachCheck</a></li>
+  <li><a href="/mfa">MFA Lab</a></li>
+  <li><a href="/about" class="active">About</a></li>
+
+</ul>
+
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <section class="about-container">
+
+    <h1>About QuantumShield</h1>
+    <p class="subtitle">An AI-integrated cybersecurity awareness initiative</p>
+
+    <!-- Section Tabs -->
+    <div class="nav-menu">
+      <div class="nav-item active" onclick="showSection('introduction', this)">Introduction</div>
+      <div class="nav-item" onclick="showSection('coordinator', this)">Coordinator</div>
+      <div class="nav-item" onclick="showSection('team', this)">Team</div>
+      <div class="nav-item" onclick="showSection('contact', this)">Contact</div>
+    </div>
+
+    <!-- Content -->
+    <div class="content-container">
+
+      <div id="introduction" class="section active">
+        <h2>Introduction</h2>
+        <p>
+          Welcome to <strong>QuantumShield</strong> – a futuristic cyber awareness platform
+          crafted using AI and modern web technologies. Our goal is to empower individuals
+          with knowledge and tools to protect their digital identity.
+        </p>
+      </div>
+
+      <div id="coordinator" class="section">
+        <h2>Project Coordinator</h2>
+        <p><strong>Mr. Kotresh N</strong><br />15+ Years of Experience • PBL Project Lead</p>
+      </div>
+
+      <div id="team" class="section">
+        <h2>Meet the Team</h2>
+        <ul>
+          <li><b>Mohammed Shohaib A</b> – Lead Developer 👨‍💻</li>
+          <li><b>Sri Sai PB</b> – UI/UX Designer 🎨</li>
+          <li><b>Bibi Sakeena</b> – Research 📚</li>
+          <li><b>Keerthi Arani</b> – Presentation 🖥️</li>
+          <li><b>Shreyas N Pawar</b> – Documentation 📝</li>
+        </ul>
+      </div>
+
+      <div id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>
+          Email: contact@quantumshield.com<br />
+          Phone: +91 9876543210
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- JS (UNCHANGED LOGIC) -->
+  <script>
+    function showSection(sectionId, el) {
+      document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+      document.getElementById(sectionId).classList.add('active');
+
+      document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+      el.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
